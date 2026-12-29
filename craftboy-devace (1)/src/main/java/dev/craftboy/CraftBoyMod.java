@@ -103,7 +103,6 @@ public class CraftBoyMod implements ModInitializer {
 				return;
 			}
 		}
-		player.drop(stack, false); // inventario lleno: cae al suelo
 	}
 
 	/** La consola no puede estar en la mano secundaria: se devuelve enseguida. */
